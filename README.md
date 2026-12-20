@@ -284,3 +284,35 @@ Public APIs can break without prior notice.
 Do not run this on production critical workloads.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## Audit Log
+
+Every mutating action is automatically audited.
+
+### What gets logged
+- Who did it (user ID + IP)
+- What they did (endpoint + HTTP method)
+- When (timestamp)
+- Before → after (changed fields)
+- Correlation ID (trace linking)
+
+### Query audit trail
+```sql
+SELECT * FROM audit_log 
+WHERE target_type = 'item' AND target_id = 42 
+ORDER BY created_at DESC;
+```
+
+### Disable for specific endpoints
+```yaml
+repo:
+  audit:
+    exclude-paths:
+      - /api/auth/login
+      - /api/auth/refresh
+```
+
+### Retention
+Default: 180 days. Override: `repo.audit.retention-days`.
+Older entries moved to cold storage or deleted.
