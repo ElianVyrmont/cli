@@ -270,3 +270,9 @@ src/main/resources/db/migration/V12__add_item_indexes.sql
 
 ### Rollback
 Not supported by Flyway. Use Blue-Green deploy for dangerous migrations.
+
+
+---
+Crafted with ❤️.
+If this project solves a problem for you, kindly leave a ⭐.
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
