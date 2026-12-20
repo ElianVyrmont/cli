@@ -276,3 +276,11 @@ Not supported by Flyway. Use Blue-Green deploy for dangerous migrations.
 Crafted with ❤️.
 If this project solves a problem for you, kindly leave a ⭐.
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## 🚧 Pre-release Notice
+This is a 0.x unstable release.
+Public APIs can break without prior notice.
+Do not run this on production critical workloads.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
