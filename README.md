@@ -247,3 +247,26 @@ mmx update latest
 ## License
 
 [MIT](LICENSE)
+
+
+## Migrations
+
+cli uses [Flyway](https://flywaydb.org/) for schema management.
+
+### Creating a migration
+```bash
+# Auto-generate empty migration
+./mvnw flyway:info  # shows current state
+
+# Write SQL manually:
+src/main/resources/db/migration/V12__add_item_indexes.sql
+```
+
+### Rules
+- File name: `V{version}__{description}.sql`
+- One concern per migration
+- No DDL in DML migrations
+- **Never modify committed migration files** (Flyway checksum will fail)
+
+### Rollback
+Not supported by Flyway. Use Blue-Green deploy for dangerous migrations.
