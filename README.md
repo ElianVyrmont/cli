@@ -316,3 +316,10 @@ repo:
 ### Retention
 Default: 180 days. Override: `repo.audit.retention-days`.
 Older entries moved to cold storage or deleted.
+
+
+## 🐳 Docker
+Images are built automatically by GitHub Actions.
+Pin tag to avoid unexpected breaking updates.
+## 📄 License
+MIT
